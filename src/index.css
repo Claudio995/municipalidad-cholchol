@@ -1,0 +1,26 @@
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+section {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+:focus-visible {
+  outline: 3px solid #f0a500 !important;
+  outline-offset: 2px;
+}
+
+footer a:hover {
+  color: #f0a500 !important;
+  transition: color 0.2s ease;
+}
